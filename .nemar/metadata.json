@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "High-Density EEG and Multi-Muscle EMG Dataset during Object Prehension with a sensorized Grasping Box in Humans",
+  "description": "Simultaneous 64-channel scalp EEG (including EOG) and 13-channel wireless surface EMG of the dominant upper limb were recorded from 14 healthy adults performing object prehension with a sensorized, Arduino-instrumented grasping box. Participants completed resting-state runs and 1558 nine-second prehension trials involving precision, unconventional thumb-ring, and whole-hand grasps, with hardware-logged sensor events. The dataset supports analyses of cortico-muscular coherence and muscle synergies during grasping.",
+  "methods_description": "EEG/EOG were recorded at 1,000 Hz with a Brain Products BrainAmp DC amplifier (62 10-20 scalp electrodes plus VEOG/HEOG). EMG from 13 dominant upper-limb muscles was recorded with Cometa WavePlus wireless sensors, low-pass filtered at 400 Hz and resampled from 2,000 to 1,000 Hz. Signals were aligned on the hardware LED-on trigger within [-2, +7] s trial epochs. Three randomized grips (precision, unconventional, whole-hand) were performed on the grasping box, with FSR/microswitch/LED events logged.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Giulia Lomele": {},
     "Tiziana Lencioni": {},
@@ -18,6 +23,36 @@
     "Maurizio Ferrarin": {},
     "Marco Rabuffetti": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "grasping"
+    },
+    {
+      "term": "object prehension"
+    },
+    {
+      "term": "cortico-muscular coherence"
+    },
+    {
+      "term": "muscle synergies"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/OSF.IO/RSV4Z",
@@ -45,14 +80,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "High-Density EEG and Multi-Muscle EMG Dataset during Object Prehension with a sensorized Grasping Box in Humans",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "5.84 GB (58 files)"
   ],
@@ -65,34 +97,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "This dataset provides simultaneous high-density scalp EEG (62 channels plus EOG) and 13-channel wireless surface EMG of the dominant upper limb, recorded at 1,000 Hz from 14 healthy adults performing object prehension with an Arduino-instrumented sensorized grasping box. Participants performed three randomized grip types (precision, unconventional thumb-ring, and whole-hand power grasp) across 1558 trials, with hardware-recorded sensor events and resting-state baseline runs. The data support analyses of cortico-muscular coherence, muscle synergies, and the neural control of grasping.",
-  "methods_description": "EEG/EOG were recorded with a Brain Products BrainAmp DC amplifier (62 10-20 scalp electrodes plus VEOG/HEOG) at 1,000 Hz, and EMG from 13 upper-limb muscles with Cometa WavePlus wireless sensors. EMG was low-pass filtered (4th-order Butterworth, 400 Hz) and resampled from 2,000 to 1,000 Hz. Trials were 9 s epochs aligned to an LED-on trigger, with object touch, lift and LED events captured by the instrumented grasping box. Resting-state runs preceded the grasping blocks.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "grasping"
-    },
-    {
-      "term": "object prehension"
-    },
-    {
-      "term": "cortico-muscular coherence"
-    }
-  ],
-  "source_hash": "c5d0d62cdb75c372ca2891453c2b875f3a9dae8b45b5c346195e6d598b06a782"
+  "source_hash": "627915390bdcb46670a125bc7a1d69983d8beddaffb5bae1b335f5fcfabf2f6f"
 }
