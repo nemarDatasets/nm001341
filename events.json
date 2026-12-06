@@ -1,0 +1,46 @@
+{
+  "onset": {
+    "Description": "Hardware Arduino/FSR/microswitch trigger onset in seconds within the concatenated [-2, +7] s trial epochs",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Phase duration in seconds (5.0 s LED-on cue window; isometric hold duration from lift to LED-off; 0.0 s for instantaneous markers)",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "sample": {
+    "Description": "Trigger onset in integer samples (0-indexed at 1000 Hz)",
+    "LongName": "Event sample"
+  },
+  "grip_type": {
+    "Description": "Instructed object grasp configuration on the concentric grasping box",
+    "Levels": {
+      "PG": "Precision grip (thumb-to-index opposition on the inner 4.5x4.5 cm square)",
+      "UG": "Unconventional non-canonical grip (thumb-to-ring opposition)",
+      "WH": "Whole-hand power grasp (all digits on the outer 9.5x9.5 cm square)"
+    }
+  },
+  "block_index": {
+    "Description": "1-based experimental block index (~30 randomized trials per block)"
+  },
+  "event_complete_trial": {
+    "Description": "Sensor trigger completeness flag from data.trials.event_complete_trial",
+    "Levels": {
+      "1": "All three expected hardware triggers (LED-on, FSR touch, and rail-end microswitch lift) were captured",
+      "0": "One or more mechanical contact triggers were not activated despite motor execution"
+    }
+  },
+  "trial_type": {
+    "Description": "Sensorized grasping-box motor sub-phase trigger event",
+    "Levels": {
+      "led_on_PG": "Visual LED go-cue onset initiating reaching and precision thumb-index grip (PG)",
+      "led_on_UG": "Visual LED go-cue onset initiating reaching and unconventional thumb-ring grip (UG)",
+      "led_on_WH": "Visual LED go-cue onset initiating reaching and whole-hand power grasp (WH)",
+      "object_touch": "First finger-object contact detected by Arcol Ohmite FSR07BE pressure sensors",
+      "object_lift": "Completion of 2 cm inclined-rail pull detected by ZF SPDT limit microswitch (onset of isometric holding phase)",
+      "led_off": "Visual LED offset (+5.0 s after LED-on) signaling end of isometric holding and hand release"
+    },
+    "LongName": "Event category"
+  }
+}

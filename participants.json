@@ -1,0 +1,23 @@
+{
+  "sex": {
+    "Description": "Biological sex of the participant",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "age": {
+    "Description": "Participant age in years at enrollment",
+    "Units": "years"
+  },
+  "handedness": {
+    "Description": "Dominant upper limb equipped with the 13 wireless EMG sensors",
+    "Levels": {
+      "R": "Right-handed",
+      "L": "Left-handed"
+    }
+  },
+  "n_trials": {
+    "Description": "Total number of 9-second object-prehension trials recorded for the participant"
+  }
+}

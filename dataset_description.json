@@ -1,0 +1,42 @@
+{
+  "Name": "High-Density EEG and Multi-Muscle EMG Dataset during Object Prehension with a sensorized Grasping Box in Humans",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Giulia Lomele",
+    "Tiziana Lencioni",
+    "Sasha D'Ambrosio",
+    "Angela Comanducci",
+    "Francesca Lucchetti",
+    "Alberto Marzegan",
+    "Chiara Camilla Derchi",
+    "Stefano Garzonio",
+    "Tiziana Atzori",
+    "Paolo Castiglioni",
+    "Luca Fornia",
+    "Maurizio Ferrarin",
+    "Marco Rabuffetti"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "This study was conducted following the principles of the Helsinki Declaration and was approved by the local Ethics Committee (Comitato Etico Territoriale Lombardia 4, protocol number CET 73/24, 24 July 2024). Informed consent was signed by each participant before enrollment in any procedure, explicitly authorizing the collection of data, its scientific analysis, and its dissemination as an open-access dataset for research purposes."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/rsv4z/",
+      "DOI": "10.17605/OSF.IO/RSV4Z",
+      "Version": "1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-026-07242-y"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework MATLAB to BrainVision BIDS-EEG+EMG converter",
+      "Description": "Converted all 14 s_1.mat..s_14.mat structures from OSF 10.17605/OSF.IO/RSV4Z into IEEE_FLOAT_32 BrainVision resting-state EEG and synchronized 77-channel (62 EEG + 2 EOG + 13 EMG) object-prehension runs with FSR/microswitch/LED event tables."
+    }
+  ]
+}

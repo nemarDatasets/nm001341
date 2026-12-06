@@ -1,0 +1,33 @@
+{
+  "TaskName": "prehension",
+  "TaskDescription": "Visually cued object prehension, 45-degree inclined rail lifting, and 5-second isometric holding on a sensorized grasping box across three randomized grasp types: precision thumb-index grip (PG), unconventional thumb-ring grip (UG), and whole-hand power grasp (WH), with synchronized 62-ch EEG, 2-ch oblique EOG, and 13-ch dominant-upper-limb wireless sEMG (Lomele et al., Scientific Data 2026).",
+  "Manufacturer": "Brain Products",
+  "ManufacturersModelName": "BrainAmp DC (EEG/EOG) + Cometa WavePlus wireless sEMG",
+  "EEGPlacementScheme": "10-20",
+  "EEGReference": "forehead",
+  "EEGGround": "forehead",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "EEGChannelCount": 62,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 13,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": {
+    "EEG_BandpassFilter": {
+      "LowCutoffHz": 0.016,
+      "HighCutoffHz": 250.0
+    }
+  },
+  "SoftwareFilters": {
+    "EMG_LowpassFilter": {
+      "CutoffHz": 400.0,
+      "FilterType": "4th-order Butterworth prior to 2000 Hz -> 1000 Hz downsampling; no software filtering applied to EEG"
+    }
+  },
+  "RecordingType": "epoched",
+  "EpochLength": 9.0,
+  "RecordingDuration": 1080.0,
+  "InstitutionName": "IRCCS Fondazione Don Carlo Gnocchi ONLUS, Milan, Italy"
+}

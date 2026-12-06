@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial multimodal BIDS-EEG+EMG curation of OSF 10.17605/OSF.IO/RSV4Z (14 participants, 28 runs of 1000 Hz 62-ch BrainAmp DC EEG + 2 EOG + 13-ch Cometa WavePlus upper-limb sEMG across 14 resting-state runs and 1558 sensorized object-prehension trials).

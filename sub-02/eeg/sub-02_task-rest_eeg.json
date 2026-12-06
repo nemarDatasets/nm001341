@@ -1,0 +1,27 @@
+{
+  "TaskName": "rest",
+  "TaskDescription": "Continuous eyes-open resting-state baseline staring at a black screen prior to the grasping task blocks (only 64-ch EEG+EOG recorded; Lomele et al., Scientific Data 2026).",
+  "Manufacturer": "Brain Products",
+  "ManufacturersModelName": "BrainAmp DC",
+  "EEGPlacementScheme": "10-20",
+  "EEGReference": "forehead",
+  "EEGGround": "forehead",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "EEGChannelCount": 62,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": {
+    "BandpassFilter": {
+      "LowCutoffHz": 0.016,
+      "HighCutoffHz": 250.0
+    }
+  },
+  "SoftwareFilters": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 643.0,
+  "InstitutionName": "IRCCS Fondazione Don Carlo Gnocchi ONLUS, Milan, Italy"
+}
