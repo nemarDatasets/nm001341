@@ -1,8 +1,8 @@
 {
   "Name": "High-Density EEG and Multi-Muscle EMG Dataset during Object Prehension with a sensorized Grasping Box in Humans",
   "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
-  "Version": "1.0.0",
+  "DatasetType": "derivative",
+  "Version": "1.0.1",
   "License": "CC0-1.0",
   "Authors": [
     "Giulia Lomele",

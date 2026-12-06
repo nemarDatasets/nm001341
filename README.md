@@ -6,7 +6,7 @@ Simultaneous `1,000 Hz` `64`-channel scalp electroencephalography (`62` `10-20` 
 
 ## Cohort Coverage, Multimodal Synchronization, and Provenance Notes
 
-- **Complete `14`-participant cohort (`sub-01`–`sub-14`)**: All `14` participant `.mat` structures (`s_1.mat`–`s_14.mat`) on `10.17605/OSF.IO/RSV4Z` are preserved (`14` `task-prehension` runs + `13` `task-rest` runs; per Lomele et al., 2026, Table 1, `sub-02` had `0` minutes of resting-state baseline recorded prior to the grasping blocks).
+- **Complete `14`-participant cohort (`sub-01`–`sub-14`)**: All `14` participant `.mat` structures (`s_1.mat`–`s_14.mat`) on `10.17605/OSF.IO/RSV4Z` are preserved (`14` `task-prehension` runs + `14` `task-rest` runs = `28` runs total, including `sub-02_task-rest` at `643.0 s`).
 - **Synchronized EEG + EOG + 13-muscle EMG representation**: Unfiltered `1,000 Hz` EEG/EOG (`0.016–250 Hz` hardware bandpass) and time-aligned `1,000 Hz` sEMG (`400 Hz` 4th-order Butterworth low-pass prior to `2,000 -> 1,000 Hz` resampling, pivoted on the hardware `LEDon_event_frame` trigger at `+2.000 s` inside each `[-2.0, +7.0] s` trial epoch) are stored together in `IEEE_FLOAT_32` BrainVision (`µV`, `EEGChannelCount: 62`, `EOGChannelCount: 2`, `EMGChannelCount: 13`) for direct cortico-muscular coherence and muscle-synergy analysis. Preprocessed ICA/SynergyAnalyzer derivatives and MATLAB plotting scripts remain on companion OSF node `https://osf.io/g6yta/` (`10.17605/OSF.IO/G6YTA`).
 - **Creator attribution (`Rule C`)**: `dataset_description.json` `Authors` lists all `13` bibliographic contributors registered on `10.17605/OSF.IO/RSV4Z` (expanding the 13th OSF contributor account handle `mrabuffetti` to full name `Marco Rabuffetti` per the companion *Scientific Data* article).
 
