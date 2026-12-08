@@ -38,5 +38,6 @@
       "Name": "nemar-digestion-framework MATLAB to BrainVision BIDS-EEG+EMG converter",
       "Description": "Converted all 14 s_1.mat..s_14.mat structures from OSF 10.17605/OSF.IO/RSV4Z into IEEE_FLOAT_32 BrainVision resting-state EEG and synchronized 77-channel (62 EEG + 2 EOG + 13 EMG) object-prehension runs with FSR/microswitch/LED event tables."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001341"
 }
