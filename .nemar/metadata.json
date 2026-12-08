@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-Density EEG and Multi-Muscle EMG Dataset during Object Prehension with a sensorized Grasping Box in Humans",
-  "description": "Simultaneous 64-channel scalp EEG (including EOG) and 13-channel wireless surface EMG of the dominant upper limb were recorded from 14 healthy adults performing object prehension with a sensorized, Arduino-instrumented grasping box. Participants completed resting-state runs and 1558 nine-second prehension trials involving precision, unconventional thumb-ring, and whole-hand grasps, with hardware-logged sensor events. The dataset supports analyses of cortico-muscular coherence and muscle synergies during grasping.",
-  "methods_description": "EEG/EOG were recorded at 1,000 Hz with a Brain Products BrainAmp DC amplifier (62 10-20 scalp electrodes plus VEOG/HEOG). EMG from 13 dominant upper-limb muscles was recorded with Cometa WavePlus wireless sensors, low-pass filtered at 400 Hz and resampled from 2,000 to 1,000 Hz. Signals were aligned on the hardware LED-on trigger within [-2, +7] s trial epochs. Three randomized grips (precision, unconventional, whole-hand) were performed on the grasping box, with FSR/microswitch/LED events logged.",
+  "description": "This dataset provides simultaneous 64-channel scalp EEG (62 EEG plus 2 EOG channels) and 13-channel wireless surface EMG of the dominant upper limb, recorded at 1,000 Hz from 14 healthy adults during object prehension with an Arduino-instrumented sensorized grasping box. It includes continuous resting-state runs and 1558 nine-second prehension trials with three randomized grip types (precision, unconventional thumb-ring, and whole-hand power grasp), together with hardware-derived sensor and LED events. The data support analyses of cortico-muscular coherence, muscle synergies, and the neural control of grasping.",
+  "methods_description": "EEG and EOG were recorded with a Brain Products BrainAmp DC amplifier (62 10-20 scalp electrodes plus oblique VEOG/HEOG, 0.016-250 Hz hardware bandpass) at 1,000 Hz. Surface EMG from 13 upper-limb muscles was recorded with Cometa WavePlus wireless sensors, low-pass filtered at 400 Hz and resampled from 2,000 to 1,000 Hz. Signals were time-aligned to the LED-on hardware trigger within [-2, +7] s trial epochs. Participants grasped a sensorized box with FSR/microswitch sensors and LED cues under three randomized grip conditions.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -95,7 +95,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "627915390bdcb46670a125bc7a1d69983d8beddaffb5bae1b335f5fcfabf2f6f"
+  "source_hash": "ea5799b8de1d50017ee1a03a59c331a3918f8a7c4a4fac3433fa7311c0a6d989"
 }
